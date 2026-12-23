@@ -948,7 +948,7 @@ BusHub75Matrix::BusHub75Matrix(const BusConfig &bc) : Bus(bc.type, bc.start, bc.
 
   mxconfig.double_buff = false; // Use our own memory-optimised buffer rather than the driver's own double-buffer
   mxconfig.driver = HUB75_I2S_CFG::FM6126A; // panel has FM6126A shift-driver chips, requires register init
-  mxconfig.gpio.e  = 18;   // same as your working sketch
+
 
   // mxconfig.driver = HUB75_I2S_CFG::ICN2038S;  // experimental - use specific shift register driver
   // mxconfig.driver = HUB75_I2S_CFG::FM6124;    // try this driver in case you panel stays dark, or when colors look too pastel
